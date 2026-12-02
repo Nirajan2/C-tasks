@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj": {}
+    "D:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj": {}
   },
   "projects": {
-    "d:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj": {
+    "D:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj",
+        "projectUniqueName": "D:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj",
         "projectName": "OperatorsAndControlFlow",
-        "projectPath": "d:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj",
+        "projectPath": "D:\\C#\\C-tasks\\OperatorsAndControlFlow\\OperatorsAndControlFlow.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "d:\\C#\\C-tasks\\OperatorsAndControlFlow\\obj\\",
+        "outputPath": "D:\\C#\\C-tasks\\OperatorsAndControlFlow\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\LENOVO\\AppData\\Roaming\\NuGet\\NuGet.Config"
