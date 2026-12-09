@@ -7,9 +7,8 @@
             //-Task 1: Created a class called student with properties called name and course.
             Student student1 = new Student();
             student1.Name = "John";
-            student1.Course = "computer science";
+            student1.Course = "compute  r science";
             student1.Age = 20;
-
 
             Student student2 = new Student();
             student2.Name = "Reshab";

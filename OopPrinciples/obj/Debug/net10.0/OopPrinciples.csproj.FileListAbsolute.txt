@@ -1,0 +1,15 @@
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.AssemblyInfoInputs.cache
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.AssemblyInfo.cs
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.csproj.CoreCompileInputs.cache
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.sourcelink.json
+D:\C#\C-tasks\OopPrinciples\bin\Debug\net10.0\OopPrinciples.exe
+D:\C#\C-tasks\OopPrinciples\bin\Debug\net10.0\OopPrinciples.deps.json
+D:\C#\C-tasks\OopPrinciples\bin\Debug\net10.0\OopPrinciples.runtimeconfig.json
+D:\C#\C-tasks\OopPrinciples\bin\Debug\net10.0\OopPrinciples.dll
+D:\C#\C-tasks\OopPrinciples\bin\Debug\net10.0\OopPrinciples.pdb
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.dll
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\refint\OopPrinciples.dll
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.pdb
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\OopPrinciples.genruntimeconfig.cache
+D:\C#\C-tasks\OopPrinciples\obj\Debug\net10.0\ref\OopPrinciples.dll

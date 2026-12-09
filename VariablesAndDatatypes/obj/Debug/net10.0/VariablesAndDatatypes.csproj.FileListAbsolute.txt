@@ -1,0 +1,14 @@
+D:\C#\secondweek\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.exe
+D:\C#\secondweek\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.deps.json
+D:\C#\secondweek\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.runtimeconfig.json
+D:\C#\secondweek\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.dll
+D:\C#\secondweek\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.pdb
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.AssemblyInfoInputs.cache
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.AssemblyInfo.cs
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.csproj.CoreCompileInputs.cache
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.dll
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\refint\VariablesAndDatatypes.dll
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.pdb
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.genruntimeconfig.cache
+D:\C#\secondweek\VariablesAndDatatypes\obj\Debug\net10.0\ref\VariablesAndDatatypes.dll
