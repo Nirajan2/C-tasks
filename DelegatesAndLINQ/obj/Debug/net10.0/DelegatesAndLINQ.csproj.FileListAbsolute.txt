@@ -1,0 +1,15 @@
+D:\C#\C-tasks\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.exe
+D:\C#\C-tasks\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.deps.json
+D:\C#\C-tasks\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.runtimeconfig.json
+D:\C#\C-tasks\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.dll
+D:\C#\C-tasks\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.pdb
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfoInputs.cache
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfo.cs
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.sourcelink.json
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.dll
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\refint\DelegatesAndLINQ.dll
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.pdb
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.genruntimeconfig.cache
+D:\C#\C-tasks\DelegatesAndLINQ\obj\Debug\net10.0\ref\DelegatesAndLINQ.dll
